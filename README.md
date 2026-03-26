@@ -11,7 +11,7 @@ Esse repositório realiza o tratamento de dados do Sistema de Alertas Rio.
 Este script realiza a unficação em um arquivo csv dos [dados pluviométricos do Sistema Alerta Rio da Prefeitura do Rio de Janeiro](https://www.sistema-alerta-rio.com.br/download/dados-pluviometricos/). Esses dados são baixados como arquivos de texto (txt) por mês e ano. O arquivo gerado no final do programa `chuva_completa.csv` com os dados de todos os meses e locais que foram baixados e processados.
 
 ## Uso
-Na pasta desse repositório, crie uma pasta `DadosPluviometricos` e coloque os dados baixados em .txt sem alterar os nomes dos arquivos. No seu compilador de preferência, execute o arquivo `alerta_rio_csv.py`, espere um aviso de "✅ aaaaaaaaaaaaaaaaaa!".  
+Na pasta desse repositório, crie uma pasta `DadosPluviometricos` e coloque os dados baixados em .txt sem alterar os nomes dos arquivos. No seu compilador de preferência, execute o arquivo `alerta_rio_csv.py`.  
 
 ## Instalação
 Os arquivos .txt são para serem utilizados dentro do [ArcGIS](https://www.arcgis.com/index.html) e os .py em um compilador Python, como explicado no [mapa mental](#Uso).
